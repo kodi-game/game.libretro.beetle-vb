@@ -6,7 +6,7 @@ Beetle VB emulates the Nintendo Virtual Boy, a tabletop video game console capab
 
 ### License
 
-GPLv2
+GPL-2.0-or-later
 
 ### Icon
 
