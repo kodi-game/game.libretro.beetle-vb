@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: game.libretro.beetle-vb\n"
 "Report-Msgid-Bugs-To: translations@kodi.tv\n"
 "POT-Creation-Date: 2017-02-04 09:56i\n"
-"PO-Revision-Date: 2026-08-21 04:16+0000\n"
+"PO-Revision-Date: 2026-12-18 18:02+0000\n"
 "Last-Translator: Alfonso Cachero <alfonso.cachero@gmail.com>\n"
 "Language-Team: Spanish (Spain) <https://kodi.weblate.cloud/projects/kodi-add-ons-game/game-libretro-beetle-vb/es_es/>\n"
 "Language: es_es\n"
@@ -15,7 +15,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 2026.8.1\n"
+"X-Generator: Weblate 2026.12.2\n"
 
 msgctxt "Addon Summary"
 msgid "Nintendo - Virtual Boy (Beetle VB)"
@@ -27,7 +27,7 @@ msgstr "Beetle VB emula la Nintendo Virtual Boy, una videoconsola de sobremesa c
 
 msgctxt "#30002"
 msgid "Anaglyph preset"
-msgstr "Preajuste de Anaglifos"
+msgstr "Preajuste de anaglifo"
 
 msgctxt "#30003"
 msgid "Palette"
@@ -35,7 +35,7 @@ msgstr "Paleta"
 
 msgctxt "#30004"
 msgid "Right analog to digital"
-msgstr "Directo de analógico a digital"
+msgstr "Analógico derecho a digital"
 
 msgctxt "#30005"
 msgid "CPU emulation  (Restart)"
@@ -43,7 +43,7 @@ msgstr "Emulación de CPU  (Reiniciar)"
 
 msgctxt "#30006"
 msgid "Side-by-side separation"
-msgstr "Separación lado-a-lado"
+msgstr "Separación lado a lado"
 
 msgctxt "#30007"
 msgid "3D mode (requires restart)"
@@ -55,63 +55,63 @@ msgstr "Permitir Direcciones Opuestas"
 
 msgctxt "#30010"
 msgid "Anaglyph preset colors."
-msgstr ""
+msgstr "Colores del preajuste de anaglifo."
 
 msgctxt "#30011"
 msgid "Number of pixels to separate left and right views in side-by-side 3D mode."
-msgstr ""
+msgstr "Número de píxeles que separan las vistas izquierda y derecha en el modo 3D lado a lado."
 
 msgctxt "#30012"
 msgid "Allow pressing up and down or left and right directions at the same time. This may cause glitches."
-msgstr ""
+msgstr "Permite pulsar a la vez las direcciones arriba y abajo o izquierda y derecha. Puede provocar fallos."
 
 msgctxt "#30013"
 msgid "Choose between faster and accurate (slower) emulation."
-msgstr ""
+msgstr "Elige entre una emulación más rápida o una precisa (más lenta)."
 
 msgctxt "#30014"
 msgid "red & blue"
-msgstr ""
+msgstr "rojo y azul"
 
 msgctxt "#30015"
 msgid "red & cyan"
-msgstr ""
+msgstr "rojo y cian"
 
 msgctxt "#30016"
 msgid "red & electric cyan"
-msgstr ""
+msgstr "rojo y cian eléctrico"
 
 msgctxt "#30017"
 msgid "green & magenta"
-msgstr ""
+msgstr "verde y magenta"
 
 msgctxt "#30018"
 msgid "yellow & blue"
-msgstr ""
+msgstr "amarillo y azul"
 
 msgctxt "#30019"
 msgid "invert x"
-msgstr ""
+msgstr "invertir x"
 
 msgctxt "#30020"
 msgid "invert y"
-msgstr ""
+msgstr "invertir y"
 
 msgctxt "#30021"
 msgid "invert both"
-msgstr ""
+msgstr "invertir ambos"
 
 msgctxt "#30022"
 msgid "Select the 3D mode. Anaglyph - used in conjunction with classic dual-lens-color glasses. Cyberscope - intended for use with the CyberScope 3D device. sidebyside - the left-eye image is displayed on the left, and the right-eye image is displayed on the right. vli - Vertical lines alternate between left and right view. hli - Horizontal lines alternate between left and right view. Does not apply to VR mode."
-msgstr ""
+msgstr "Selecciona el modo 3D. Anaglyph: se usa con las clásicas gafas de lentes de dos colores. Cyberscope: pensado para usarse con el dispositivo CyberScope 3D. sidebyside: la imagen del ojo izquierdo se muestra a la izquierda y la del ojo derecho a la derecha. vli: las líneas verticales alternan entre la vista izquierda y la derecha. hli: las líneas horizontales alternan entre la vista izquierda y la derecha. No se aplica al modo VR."
 
 msgctxt "#30023"
 msgid "VR"
-msgstr ""
+msgstr "VR"
 
 msgctxt "#30024"
 msgid "Enabled shows both eyes as a stereo screen whenever the frontend presents them, in a headset or a stereo display mode. Disabled keeps the chosen 3D mode."
-msgstr ""
+msgstr "Si está activado, se muestran ambos ojos como una pantalla estéreo siempre que el frontend los presente, en un visor o en un modo de pantalla estéreo. Si está desactivado, se mantiene el modo 3D elegido."
 
 #~ msgctxt "#30001"
 #~ msgid "3D mode"
