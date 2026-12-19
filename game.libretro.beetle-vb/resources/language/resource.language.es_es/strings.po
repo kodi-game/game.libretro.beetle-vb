@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: game.libretro.beetle-vb\n"
 "Report-Msgid-Bugs-To: translations@kodi.tv\n"
 "POT-Creation-Date: 2017-02-04 09:56i\n"
-"PO-Revision-Date: 2026-12-18 18:02+0000\n"
+"PO-Revision-Date: 2026-12-19 10:06+0000\n"
 "Last-Translator: Alfonso Cachero <alfonso.cachero@gmail.com>\n"
 "Language-Team: Spanish (Spain) <https://kodi.weblate.cloud/projects/kodi-add-ons-game/game-libretro-beetle-vb/es_es/>\n"
 "Language: es_es\n"
@@ -47,7 +47,7 @@ msgstr "Separación lado a lado"
 
 msgctxt "#30007"
 msgid "3D mode (requires restart)"
-msgstr "Modo 3D (requiere reinicio)"
+msgstr "Modo 3D (requiere reiniciar)"
 
 msgctxt "#30008"
 msgid "Allow Opposite Directions"
@@ -67,7 +67,7 @@ msgstr "Permite pulsar a la vez las direcciones arriba y abajo o izquierda y der
 
 msgctxt "#30013"
 msgid "Choose between faster and accurate (slower) emulation."
-msgstr "Elige entre una emulación más rápida o una precisa (más lenta)."
+msgstr "Permite elegir entre una emulación más rápida o una precisa (más lenta)."
 
 msgctxt "#30014"
 msgid "red & blue"
